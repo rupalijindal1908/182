@@ -1,0 +1,5 @@
+print("hi!")
+print(5)
+print("this is me",6)
+print("and this is fun \n" )
+print("this is a star! look!!!",end=("⭐"))
